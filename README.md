@@ -263,10 +263,10 @@ distillation-column-design-assistant/
 ├── LICENSE
 │
 ├── screenshots/
-│   ├── 01_input_specifications.png
-│   ├── 02_shortcut_calculations.png
-│   ├── 03_tray_hydraulics.png
-│   ├── 04_final_design_results.png
+│   ├── Cost_estimation.png
+│   ├── Final_result.png
+│   ├── input_specifications.png
+│   ├── Tray_hydraulics.png
 │
 └── results/
     ├── trial_log.csv
