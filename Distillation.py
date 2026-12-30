@@ -763,7 +763,7 @@ elif optimization == "3":
         results_df["Nmin_shortcut"] = Nmin_exact
 
         print(results_df[["Reflux", "R/Rmin", "Stages", "FeedStage", "Purity", "Total_$/yr"]])
-        results_df.to_csv("tradeoff_results.csv", index=False)
+        results_df.to_csv("Results.csv", index=False)
 
         best = results_df.loc[results_df["Total_$/yr"].idxmin()]
         reflux_achieved = best["Reflux"]
