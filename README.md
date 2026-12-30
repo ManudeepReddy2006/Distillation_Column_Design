@@ -207,13 +207,13 @@ git clone https://github.com/YOUR_USERNAME/distillation-column-design-assistant.
 Navigate to the project directory:
 
 ```bash
-cd distillation-column-design-assistant
+cd Distillation_Column_Design
 ```
 
 Run the Python script:
 
 ```bash
-python distillation_design_assistant.py
+python Distillation.py
 ```
 
 Enter the feed conditions, components and separation specifications when prompted.
@@ -226,7 +226,7 @@ Enter the feed conditions, components and separation specifications when prompte
 
 Contains the results recorded during the simulation and design search, allowing different trial conditions to be examined.
 
-### tradeoff_results.csv
+### Results.csv
 
 Generated when the minimum annual cost optimization option is selected. It contains the design comparison results used in the preliminary economic evaluation.
 
@@ -267,12 +267,10 @@ distillation-column-design-assistant/
 │   ├── 02_shortcut_calculations.png
 │   ├── 03_tray_hydraulics.png
 │   ├── 04_final_design_results.png
-│   ├── 05_economic_optimization.png
-│   └── 06_exported_results.png
 │
 └── results/
     ├── trial_log.csv
-    └── tradeoff_results.csv
+    └── Results.csv
 ```
 
 *The screenshot and results folders should contain the corresponding files generated or captured from actual program runs.*
