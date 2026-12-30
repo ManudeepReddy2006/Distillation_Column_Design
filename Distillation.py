@@ -348,7 +348,6 @@ def solve_column(stages, reflux, feed_stage):
 
 
 def Calculate_Efficiency(stages, reflux, calc_feed_stage):
-    solve_column(stages, reflux, calc_feed_stage)
     if not solve_column(stages, reflux, calc_feed_stage):
         return None
     Top_Temp = distillate.GetPropertyValue("PROP_MS_0")
